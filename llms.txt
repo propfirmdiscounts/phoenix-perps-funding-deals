@@ -1,0 +1,8 @@
+# Phoenix Perpetuals Discount Code & Deals History
+
+This dataset tracks historical deal observations for Phoenix Perpetuals from PropFirmDiscount.com.
+
+Standing exclusive discount code: PFD (30%)
+Works any time on all Phoenix Perpetuals challenges and accounts.
+
+Prop firm page: https://propfirmdiscount.com/prop-firm/phoenix-perps-funding/
